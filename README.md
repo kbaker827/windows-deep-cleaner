@@ -1,5 +1,7 @@
 # Windows Deep Cleaner
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 **A comprehensive Python GUI tool for deep cleaning Windows machines.**
 
 Remove unwanted and unnecessary files to free up disk space. Supports both per-user and machine-wide cleaning modes.
